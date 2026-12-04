@@ -582,6 +582,50 @@ footer .foot-bottom a{color:var(--hero-muted);text-decoration:underline}
 .shopcats button.on small{color:var(--ink)}
 .owner-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .owner-cat{max-width:180px;padding:6px 10px;font-size:.84rem;background:#151a21;color:var(--hero-ink);border-color:#2b333e}
+/* ===== Style sobre : pas de halos, pas d'animations, bordures discrètes ===== */
+*,*::before,*::after{animation:none!important;transition:none!important}
+.typing{width:auto!important;border-right:0!important}
+.hero-band{background:var(--hero)!important}
+.logo-badge svg{filter:none}
+.btn{border-radius:8px}
+.btn:hover,.offer:hover,.card:hover,.color:hover:not([disabled]),.gtab:hover{box-shadow:none!important;transform:none!important}
+.panel,.band .panel,.offer,.card,.color,.mat,.review,.gtab,.gstage,.kpi,.faq details,.empty{border:1px solid #2a3038!important;box-shadow:none!important;border-radius:10px}
+.card:hover,.gtab:hover,.color:hover:not([disabled]){border-color:#4a5360!important}
+.gtab[aria-selected="true"]{border-color:var(--glow)!important;background:#11181f}
+.empty{border-style:solid!important}
+.panel .drop{border:1px dashed #4a5360!important}
+#addMore{border:1px solid #4a5360!important}
+.guide-open{border:1px solid #4a5360;background:transparent;border-radius:8px;font-weight:600}
+.guide-open span{display:none}
+.cart,.od-via,.od-where,.od-alert,.od-pending,.od-leave,.od-next,.aprice,.part{border-width:1px!important;border-color:#2a3038!important;background:transparent!important;border-radius:10px}
+.od-pay{border-radius:10px}
+.stepH{display:block;font:700 1.02rem var(--f-body);color:var(--hero-ink);margin:10px 0 0;padding-top:12px;border-top:1px solid #2a3038}
+.reply24::before{display:none}
+.reply24{display:block}
+.tag,.badges .tag,.card .tag,.color .tag,.review .tag,.offer .tag,.panel .tag{background:none!important;padding:0;border-radius:0;font:600 .78rem var(--f-body);letter-spacing:0;color:var(--hero-muted)!important}
+.tag.solid{color:var(--glow)!important}
+.ctags{gap:4px 12px}
+.ctags .sw{border-radius:2px}
+.od-steps li{border-radius:6px;padding:5px 10px}
+.od-steps li b{display:none}
+.trk-steps i{border-radius:4px}
+.gnum{display:none}
+.guide li::before{border-radius:6px}
+.wait{border-radius:4px}
+.shopcats button{border-radius:8px;border:1px solid #2a3038}
+.subcats button{border-radius:8px}
+.cpick label{border-radius:8px}
+.cpick label:has(input:checked){box-shadow:none}
+.cpick label:has(input:checked)::after{display:none}
+.fab{border-radius:10px;border-width:1px}
+.hero h1 em{color:inherit}
+.hero-note{color:var(--hero-muted);font-size:1rem;max-width:56ch}
+.about{display:grid;gap:12px;max-width:680px}
+.about h2{font-size:1.6rem}
+.about p{color:var(--muted);font-size:1.02rem;line-height:1.7}
+.mock-bar i{display:none}
+.foot h4{text-transform:none;letter-spacing:0;font:700 .95rem var(--f-body)}
+.panel > .stepH:first-child,.panel > .help:first-child + .stepH{border-top:0;padding-top:0;margin-top:0}
 a{color:var(--accent)}
 </style>
 
@@ -638,20 +682,18 @@ a{color:var(--accent)}
   <div class="hero-band">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <span class="eyebrow" style="color:var(--hero-muted)">Impression 3D · Suisse</span>
-        <h1>Des objets imprimés en 3D, <em>livrés chez vous.</em></h1>
-        <p>Hyper Tech imprime en 3D les objets que vous voulez : pièces de rechange, cadeaux, déco, supports… En plastique PLA ou PETG, puis envoyés chez vous partout en Suisse.</p>
-        <div class="chips">
-          <span class="chip">PLA &amp; PETG</span><span class="chip">Max 21 × 21 × 20 cm</span><span class="chip">1 couleur par pièce</span><span class="chip">Personnalisation possible</span><span class="chip">Envoi partout en Suisse</span>
-        </div>
+                <h1>Des objets imprimés en 3D, <em>livrés chez vous.</em></h1>
+        <p>Hyper Tech imprime en 3D les objets que vous voulez : pièces de rechange, cadeaux, déco, supports… et vous les envoie partout en Suisse.</p>
+        <p class="hero-note">J'imprime en PLA et en PETG, une couleur par pièce, jusqu'à 21 × 21 × 20 cm. Je peux aussi ajouter un prénom ou un texte sur votre objet.</p>
       </div>
     </div>
   </div>
   <div class="wrap hero-below">
-    <div class="how3" aria-label="Comment ça marche">
-      <div class="offer"><span class="num">1</span><h3>Vous choisissez</h3><p>Votre fichier 3D, un lien vers un modèle trouvé sur Internet, ou simplement une idée que je dessine pour vous. Ou une création toute prête de la boutique.</p></div>
-      <div class="offer"><span class="num">2</span><h3>Vous voyez le prix</h3><p>Avec un fichier, le prix s'affiche tout de suite. Vous choisissez la couleur, la taille et la solidité, puis vous payez par TWINT.</p></div>
-      <div class="offer"><span class="num">3</span><h3>Je l'imprime et je l'envoie</h3><p>J'imprime votre pièce avec soin, je la contrôle et je vous l'envoie par La Poste. La livraison Economy est offerte dès CHF 60.</p></div>
+    <div class="about">
+      <h2>Comment ça se passe</h2>
+      <p>Vous m'envoyez un fichier 3D, le lien d'un modèle trouvé sur Internet, ou même juste une idée que je dessine pour vous. Vous pouvez aussi prendre une des créations de la boutique.</p>
+      <p>Avec un fichier, le prix s'affiche tout de suite et vous payez par TWINT. Pour un lien ou une idée, je regarde d'abord et je vous envoie le prix par e-mail.</p>
+      <p>J'imprime ensuite la pièce chez moi, je la vérifie et je l'envoie par La Poste. Au-dessus de CHF 60, la livraison Economy ne coûte rien.</p>
     </div>
   </div>
 </section>
@@ -661,7 +703,6 @@ a{color:var(--accent)}
 <section id="sur-mesure" data-page>
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">Sur mesure</span>
       <h2>Importez votre modèle, voyez le prix.</h2>
       <p class="muted">Avec un fichier .stl, le prix affiché est le prix à payer. Avec un lien ou une création, je vous confirme le prix par e-mail.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm ghost" type="button" id="openSettings" hidden>Réglages des prix</button><button class="btn sm ghost" type="button" id="openStock" hidden>Gérer mes bobines</button></div>
@@ -704,14 +745,14 @@ a{color:var(--accent)}
     </form>
     <div class="custom">
       <div class="panel">
-        <div class="stepH"><b>1</b>Votre modèle</div>
+        <h3 class="stepH">D'abord, votre modèle</h3>
         <span class="help">Qu'avez-vous ? Choisissez une seule réponse.</span>
         <div class="seg" id="modeSeg">
           <label><input type="radio" name="mode" value="file" checked> J'ai un fichier .stl</label>
           <label><input type="radio" name="mode" value="link"> J'ai un lien (Printables…)</label>
           <label><input type="radio" name="mode" value="idea"> Je n'ai rien : je décris mon idée</label>
         </div>
-        <button class="guide-open" type="button" data-guide><span>?</span> Je ne sais pas comment faire : voir le guide pas à pas</button>
+        <button class="guide-open" type="button" data-guide>Je ne sais pas comment faire : voir le guide</button>
         <div id="fileBox" class="field">
           <label class="drop" id="drop" for="stlIn">
             <input id="stlIn" type="file" accept=".stl">
@@ -734,16 +775,16 @@ a{color:var(--accent)}
           <div class="field"><label for="crDesc">Votre idée</label><span class="help">Décrivez l'objet, son usage et les détails importants. Plus c'est précis, plus le devis est juste.</span><textarea id="crDesc" maxlength="600" placeholder="Ex. : un clip pour remplacer celui cassé de mon store, 4 cm de long…"></textarea></div>
           <div class="field"><label for="crSize">Taille souhaitée</label><span class="help">Longueur × largeur × hauteur en cm, même approximative.</span><input id="crSize" placeholder="8 × 5 × 3 cm"></div>
         </div>
-        <div class="stepH"><b>2</b>Taille</div>
+        <h3 class="stepH">La taille</h3>
         <div class="field" id="scaleBox">
           <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><label for="scale">Taille de la pièce</label><span class="mono" id="dimsOut"></span></div>
           <span class="help">Agrandit ou réduit le modèle : 100 % = taille d'origine, 50 % = deux fois plus petit. Maximum 21 × 21 × 20 cm.</span>
           <div class="scale-row"><input id="scale" type="range" min="10" max="300" step="5" value="100" aria-label="Taille en pourcentage"><div class="unit" style="width:118px;flex:none"><input id="scaleN" type="number" min="1" max="1000" value="100" aria-label="Taille en pourcentage" inputmode="numeric"><span>%</span></div></div>
           <button class="btn sm ghost" type="button" id="fitBtn" hidden>Ajuster à la taille maximale</button>
         </div>
-        <div class="stepH"><b>3</b>Couleur</div>
+        <h3 class="stepH">La couleur</h3>
         <div class="field"><span class="help">Touchez la couleur de votre choix. <b>PLA</b> : beau et précis, pour la déco et les cadeaux. <b>PETG</b> : plus solide, pour les objets utiles ou d'extérieur, un peu plus cher.</span><div class="cpick" id="colorSeg"></div></div>
-        <div class="stepH"><b>4</b>Solidité</div>
+        <h3 class="stepH">Plus ou moins solide</h3>
         <div class="field">
           <span class="legend">Remplissage</span>
           <span class="help">L'intérieur d'une pièce imprimée n'est pas plein : c'est un quadrillage. Plus le remplissage est élevé, plus la pièce est solide et lourde.</span>
@@ -755,7 +796,7 @@ a{color:var(--accent)}
           </div>
           <span class="small muted" id="infillHint"></span>
         </div>
-        <div class="stepH"><b>5</b>Options et envoi</div>
+        <h3 class="stepH">Personnalisation, quantité et envoi</h3>
         <div class="field" id="persoBox">
           <label class="check"><input type="checkbox" id="persoOn"> <span><b>Ajouter une personnalisation</b> <span class="muted">(+ <span id="persoFee">CHF 5.00</span>)</span></span></label>
           <span class="small muted">Je modifie le modèle moi-même : prénom, texte, logo, trou pour porte-clés, adaptation de forme.</span>
@@ -767,7 +808,7 @@ a{color:var(--accent)}
         </div>
       </div>
       <div class="panel receipt" aria-live="polite">
-        <div class="stepH"><b>6</b>Votre prix et l'envoi</div>
+        <h3 class="stepH">Ce que ça vous coûte</h3>
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3>Votre estimation</h3><span class="tag" id="rMat"></span></div>
         <div id="rMsg"></div>
         <div class="lines" id="rLines"></div>
@@ -789,7 +830,6 @@ a{color:var(--accent)}
   <div class="wrap">
     <div class="shop-top">
       <div class="head" style="margin:0">
-        <span class="eyebrow" id="weekLabel">Sélection de la semaine</span>
         <h2>Les créations de la semaine</h2>
         <p class="muted">Livraison comprise.</p>
       </div>
@@ -813,7 +853,7 @@ a{color:var(--accent)}
         <div class="field full"><label for="aDesc">Description</label><textarea id="aDesc" maxlength="260" placeholder="Deux pièces qui s'emboîtent, imprimées en PLA."></textarea></div>
       </div>
       <div class="field"><span class="legend">Pièces de l'objet</span><span class="help">Un objet en plusieurs pièces (par exemple un fidget en 2 parties) : importez tous ses fichiers .stl d'un coup. Chaque fichier devient une pièce, avec sa propre couleur. Le prix se calcule tout seul.</span></div>
-      <label class="drop multi" for="aMulti"><input id="aMulti" type="file" accept=".stl" multiple><b>📂 Importer tous les fichiers .stl de l'objet</b><span class="small muted">Sélectionnez plusieurs fichiers à la fois (Ctrl ou Cmd + clic), ou glissez-les ici.</span></label>
+      <label class="drop multi" for="aMulti"><input id="aMulti" type="file" accept=".stl" multiple><b>Importer tous les fichiers .stl de l'objet</b><span class="small muted">Sélectionnez plusieurs fichiers à la fois (Ctrl ou Cmd + clic), ou glissez-les ici.</span></label>
       <div class="parts" id="aParts"></div>
       <button class="btn sm" type="button" id="aAddPart" style="justify-self:start">+ Ajouter encore une pièce</button>
       <div class="aprice" id="aCalc"></div>
@@ -837,7 +877,6 @@ a{color:var(--accent)}
 <section id="livraison" data-page>
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">Livraison &amp; paiement</span>
       <h2>Envoi par La Poste, partout en Suisse.</h2>
     </div>
     <div class="info">
@@ -884,7 +923,6 @@ a{color:var(--accent)}
   <div class="wrap">
     <div class="shop-top">
       <div class="head" style="margin:0">
-        <span class="eyebrow">Avis &amp; questions</span>
         <h2>Ce qu'en pensent mes clients</h2>
         <p class="muted" id="avgLine"></p>
       </div>
@@ -892,7 +930,7 @@ a{color:var(--accent)}
     </div>
     <form class="atelier" id="reviewPanel" hidden novalidate>
       <h3>Publier un avis reçu <span class="tag solid">visible par vous seule</span></h3>
-      <p class="small muted">Recopiez ici un avis qu'un client vous a envoyé. Publiez uniquement de vrais avis, avec l'accord du client.</p>
+      <p class="small muted">Recopiez ici un avis qu'un client vous a envoyé. Publiez uniquement des avis réels, avec l'accord du client.</p>
       <div class="fgrid">
         <div class="field"><label for="rvName">Prénom du client</label><input id="rvName" maxlength="30" placeholder="Marie"></div>
         <div class="field"><span class="legend">Note</span><div class="stars-in" id="rvStars"></div></div>
@@ -953,7 +991,6 @@ a{color:var(--accent)}
 <section id="mentions" data-page>
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">Informations légales</span>
       <h2>Mentions légales et protection des données</h2>
     </div>
     <div class="legal">
@@ -989,24 +1026,23 @@ a{color:var(--accent)}
 <dialog class="guide-dlg" id="guideDlg" aria-label="Guide pas à pas">
     <div class="shop-top">
       <div class="head" style="margin:0">
-        <span class="eyebrow">Guide</span>
-        <h2>Votre modèle en 3 minutes</h2>
+        <h2>Trouver et envoyer un modèle</h2>
         <p class="muted">Choisissez votre situation, puis suivez les étapes.</p>
       </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost" href="https://www.printables.com" target="_blank" rel="noopener">Ouvrir Printables ↗</a><button class="btn" type="button" id="guideClose">Fermer le guide</button></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost" href="https://www.printables.com" target="_blank" rel="noopener">Ouvrir Printables</a><button class="btn" type="button" id="guideClose">Fermer le guide</button></div>
     </div>
     <div class="gtabs" role="tablist" aria-label="Choisissez votre situation">
       <button type="button" role="tab" class="gtab" data-g="find"><b>Je cherche un modèle</b><span>Trouver une idée sur Printables</span></button>
       <button type="button" role="tab" class="gtab" data-g="stl"><b>Je télécharge le .stl</b><span>Puis je l'importe ici</span></button>
-      <button type="button" role="tab" class="gtab" data-g="link"><b>J'envoie juste le lien</b><span>Le plus simple, même sur téléphone</span></button>
+      <button type="button" role="tab" class="gtab" data-g="link"><b>J'envoie juste le lien</b><span>Pratique depuis un téléphone</span></button>
     </div>
     <div class="gstage">
       <div class="gprogress" id="gProgress"></div>
       <div class="gstep" id="gStep" aria-live="polite"></div>
       <div class="gnav">
-        <button type="button" class="btn ghost sm" id="gPrev">← Précédent</button>
+        <button type="button" class="btn ghost sm" id="gPrev">Précédent</button>
         <span class="mono muted" id="gCount"></span>
-        <button type="button" class="btn sm" id="gNext">Suivant →</button>
+        <button type="button" class="btn sm" id="gNext">Suivant</button>
       </div>
     </div>
   </dialog>
@@ -1312,7 +1348,7 @@ $("colors").innerHTML = COLORS.map(c => `
     <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${c.mat}</span>${stockTag(c)}</div>
     <div class="qty-bar ${c.stock!=="ok"?"low":""}" role="img" aria-label="${Math.round(c.grams)} grammes restants"><i style="width:${Math.min(100, c.grams/10)}%"></i></div>
     <span class="qty-txt">${c.stock==="out" ? "Plus de filament" : `${Math.round(c.grams)} g restants · ≈ ${Math.floor(c.grams/15)} Benchys`}</span>
-    ${c.stock==="out" ? "" : `<span class="pick">Choisir cette couleur →</span>`}
+    ${c.stock==="out" ? "" : `<span class="pick">Choisir cette couleur</span>`}
   </button>`).join("");
 
 /* ===== Guide interactif ===== */
@@ -1324,8 +1360,8 @@ const GUIDE = {
      m: browser("printables.com", `<div class="mock-search">⌕ <span class="typing">phone stand</span></div><div class="mock-grid">${[1,2,3].map(()=>`<div class="mock-card"><div class="img">${BOAT}</div><div class="mock-line"></div></div>`).join("")}</div>`)},
     {t:"Choisissez un bon modèle", p:"Préférez un modèle avec beaucoup de « Makes » (des photos d'impressions réussies), en une seule pièce, et dont la licence autorise l'impression. Vérifiez la taille : 21 × 21 × 20 cm maximum.",
      m: browser("printables.com/search?q=phone+stand", `<div class="mock-grid">${[0,1,2].map(i=>`<div class="mock-card ${i===1?"pick":""}"><div class="img">${BOAT}</div><div class="mock-line" style="width:${70+i*10}%"></div><span class="mono" style="font-size:.66rem">${[120,540,35][i]} Makes</span></div>`).join("")}</div>`)},
-    {t:"Fichier ou lien, à vous de choisir", p:"Sur ordinateur, téléchargez le fichier .stl et importez-le pour voir le prix tout de suite. Sur téléphone, le plus simple est de m'envoyer le lien.",
-     m: `<div class="gtabs" style="grid-template-columns:1fr;margin:0"><button type="button" class="gtab" data-jump="stl"><b>Je télécharge le .stl →</b><span>Prix immédiat</span></button><button type="button" class="gtab" data-jump="link"><b>J'envoie juste le lien →</b><span>Je calcule pour vous</span></button></div>`}
+    {t:"Fichier ou lien, à vous de choisir", p:"Sur ordinateur, téléchargez le fichier .stl et importez-le pour voir le prix tout de suite. Sur téléphone, envoyez-moi plutôt le lien.",
+     m: `<div class="gtabs" style="grid-template-columns:1fr;margin:0"><button type="button" class="gtab" data-jump="stl"><b>Je télécharge le .stl</b><span>Prix immédiat</span></button><button type="button" class="gtab" data-jump="link"><b>J'envoie juste le lien</b><span>Je calcule pour vous</span></button></div>`}
   ],
   stl: [
     {t:"Cliquez sur Download", p:"Sur la page du modèle, cliquez sur le bouton orange « Download », à droite des photos. Printables peut vous demander de créer un compte gratuit.",
@@ -1333,7 +1369,7 @@ const GUIDE = {
     {t:"Prenez le fichier .stl", p:"Une liste de fichiers s'ouvre. Téléchargez celui qui se termine par .stl. Ignorez les .3mf et les .gcode.",
      m: `<div class="mock"><div class="mock-body"><div class="file-row dim"><span>phone_stand.3mf</span><span>↓</span></div><div class="file-row hl"><span>phone_stand.stl</span><span class="arr">↓ celui-ci</span></div><div class="file-row dim"><span>phone_stand_PLA.gcode</span><span>↓</span></div></div></div>`},
     {t:"Un .zip ? Ouvrez-le", p:"Si vous avez reçu un fichier .zip : sur PC, clic droit puis « Extraire tout » ; sur Mac, double-cliquez. Le .stl est à l'intérieur, dans votre dossier Téléchargements.",
-     m: `<div class="mock"><div class="mock-body"><div class="zipflow"><span class="fileico">.zip</span><span class="flow-arrow">→</span><span class="fileico stl">.stl</span></div></div></div>`},
+     m: `<div class="mock"><div class="mock-body"><div class="zipflow"><span class="fileico">.zip</span><span class="flow-arrow">puis</span><span class="fileico stl">.stl</span></div></div></div>`},
     {t:"Importez-le ici", p:"Glissez le fichier dans la case « Importer un fichier .stl ». Choisissez la taille, la couleur et le remplissage : le prix s'affiche aussitôt.",
      m: `<div class="mock"><div class="mock-body"><div class="mini-drop"><span class="chip-file">phone_stand.stl</span><b>Modèle importé</b><span class="muted">Prix : calculé automatiquement</span></div></div></div>`,
      cta:{label:"Importer mon fichier", act:"file"}}
@@ -1351,7 +1387,7 @@ function renderGuide(anim){
   const steps = GUIDE[gKey], st = steps[gIdx];
   document.querySelectorAll(".gtab[data-g]").forEach(b => b.setAttribute("aria-selected", b.dataset.g === gKey));
   $("gProgress").innerHTML = steps.map((_, i) => `<i class="${i <= gIdx ? "on" : ""}"></i>`).join("");
-  $("gStep").innerHTML = `<div class="gtext"><span class="gnum">${String(gIdx+1).padStart(2,"0")}</span><h3>${st.t}</h3><p>${st.p}</p>${st.cta ? `<button type="button" class="btn" data-act="${st.cta.act}" style="justify-self:start">${st.cta.label} →</button>` : ""}</div>${st.m}`;
+  $("gStep").innerHTML = `<div class="gtext"><span class="gnum">${String(gIdx+1).padStart(2,"0")}</span><h3>${st.t}</h3><p>${st.p}</p>${st.cta ? `<button type="button" class="btn" data-act="${st.cta.act}" style="justify-self:start">${st.cta.label}</button>` : ""}</div>${st.m}`;
   if (anim){ $("gStep").classList.remove("enter"); void $("gStep").offsetWidth; $("gStep").classList.add("enter"); }
   $("gCount").textContent = `Étape ${gIdx+1} / ${steps.length}`;
   $("gPrev").disabled = gIdx === 0;
@@ -1375,7 +1411,7 @@ const catLinks = [...document.querySelectorAll("#cats a")];
 const catById = Object.fromEntries(catLinks.map(a => [a.getAttribute("href").slice(1), a]));
 const guideTab = k => () => { gKey = k; gIdx = 0; renderGuide(true); };
 const SUBS = {
-  "sur-mesure": [["? Guide pas à pas", () => openGuide()], ["Importer un .stl", () => goCustom("file")], ["Coller un lien Printables", () => goCustom("link")], ["Création personnalisée", () => goCustom("idea")], ["Remplissage", "#infillSeg"], ["Personnalisation", "#persoOn"], ["Estimation", ".receipt"]],
+  "sur-mesure": [["Guide", () => openGuide()], ["Importer un .stl", () => goCustom("file")], ["Coller un lien Printables", () => goCustom("link")], ["Création personnalisée", () => goCustom("idea")], ["Remplissage", "#infillSeg"], ["Personnalisation", "#persoOn"], ["Estimation", ".receipt"]],
   "boutique":   [["Créations de la semaine", "#shop"]],
   "livraison":  [["Tarifs La Poste", "#livraison .info > .panel:first-child"], ["Paiement", "#livraison .info > .panel:last-child"], ["Suivre ma commande", "#suivi"]],
   "avis":       [["Lire les avis", "#reviewList"], ["Laisser un avis", "#avis .reviews > .panel"], ["Questions fréquentes", "#questions"], ["Écrivez-moi", "#questions > .panel"]]
@@ -1535,7 +1571,7 @@ function renderShopCats(){
 document.addEventListener("click", e => { const b = e.target.closest("#shopCats [data-cat]"); if (!b) return; shopCat = b.dataset.cat; renderShop(); });
 function renderShop(){
   const week = isoWeek();
-  $("weekLabel").textContent = "Sélection · semaine " + week.split("-S")[1];
+  if ($("weekLabel")) $("weekLabel").textContent = "Sélection · semaine " + week.split("-S")[1];
   renderShopCats();
   const all = catalog.items.slice().sort((a,b) => (b.week||"").localeCompare(a.week||""));
   const items = shopCat === "all" ? all : all.filter(it => it.cat === shopCat);
@@ -1559,7 +1595,7 @@ function renderShop(){
         <div class="row"><h3>${esc(it.name)}</h3><span class="price">${chf(+it.price)}</span></div>
         <p class="small muted">${esc(it.desc)}</p>
         <div class="ctags">${[...new Map(ps.map(pt => [pt.color, colorOf(pt.color)])).values()].map(c => `<span class="tag"><span class="sw" style="background:${esc(c.hex)}"></span>${c.mat} · ${esc(c.name)}</span>`).join("")}${ps.length > 1 ? `<span class="tag">${ps.reduce((n,pt) => n + (pt.qty||1), 0)} pièces</span>` : ""}${it.dims?`<span class="tag">${esc(it.dims)}</span>`:""}</div>
-        ${OWNER ? `<div class="owner-row"><select class="owner-cat" data-cat-item="${esc(it.id)}" aria-label="Catégorie"><option value="">Sans catégorie</option>${catalog.categories.map(c => `<option value="${esc(c.id)}" ${it.cat===c.id?"selected":""}>${esc(c.name)}</option>`).join("")}</select><button class="btn ghost sm owner-del" type="button" data-del-item="${esc(it.id)}">✕ Retirer de la boutique</button></div>` : ""}
+        ${OWNER ? `<div class="owner-row"><select class="owner-cat" data-cat-item="${esc(it.id)}" aria-label="Catégorie"><option value="">Sans catégorie</option>${catalog.categories.map(c => `<option value="${esc(c.id)}" ${it.cat===c.id?"selected":""}>${esc(c.name)}</option>`).join("")}</select><button class="btn ghost sm owner-del" type="button" data-del-item="${esc(it.id)}">Retirer de la boutique</button></div>` : ""}
         <div class="card-actions">
           ${it.pay ? `<a class="btn sm" href="${esc(it.pay)}" target="_blank" rel="noopener">Payer avec TWINT</a>` : ""}
           <a class="btn sm ${it.pay?"ghost":""}" href="${esc(waLink(msg))}" data-order="${esc(msg)}" data-amount="${+it.price}" data-summary="${esc("Boutique : " + it.name)}" target="_blank" rel="noopener">${it.pay?"Une question":"Commander"}</a>
@@ -1713,9 +1749,9 @@ const stepsFor = o => o.quote ? ["recue","devis","payee","impression","imprimee"
 const fmtDur = ms => { const h = Math.floor(ms/36e5), d = Math.floor(h/24); return d ? `${d} j${h%24 ? " " + (h%24) + " h" : ""}` : h ? `${h} h` : `${Math.max(1, Math.round(ms/6e4))} min`; };
 function waitBadge(o){
   const sent = o.steps.find(x => x.s === "envoyee");
-  if (sent) return `<span class="wait done">✓ envoyée en ${fmtDur(new Date(sent.at) - new Date(o.created))}</span>`;
+  if (sent) return `<span class="wait done">Envoyée en ${fmtDur(new Date(sent.at) - new Date(o.created))}</span>`;
   const ms = Date.now() - new Date(o.created), d = ms / 864e5;
-  return `<span class="wait ${d >= 5 ? "late" : d >= 3 ? "warn" : ""}">⏱ Le client attend depuis ${fmtDur(ms)}</span>`;
+  return `<span class="wait ${d >= 5 ? "late" : d >= 3 ? "warn" : ""}">Le client attend depuis ${fmtDur(ms)}</span>`;
 }
 const fmtDT = iso => new Date(iso).toLocaleString("fr-CH", {day:"numeric", month:"long", hour:"2-digit", minute:"2-digit"});
 function trackHtml(o){
@@ -1746,7 +1782,7 @@ async function loadAdminOrders(){
     $("trkAdmin").innerHTML = `<h3 style="margin-top:18px">Mes commandes <span class="tag solid">visible par vous seule</span></h3>` + (list.length ? list.map(o => {
       const last = o.steps[o.steps.length-1].s;
       return `<div class="trk-admin-row" data-oid="${esc(o.id)}"><div>${waitBadge(o)}<br><b>${esc(o.id)}</b> · ${esc(o.name || "")} · ${esc(o.summary || "")}${o.amount ? " · " + chf(o.amount) : " · sur devis"}<br><small class="muted">Reçue le ${fmtDT(o.created)} · étape actuelle : ${STEP_LABEL[last]}</small>
-        ${(() => { const fl = (o.files && o.files.length) ? o.files : o.file ? [o.file] : []; return fl.length ? `<div class="trk-files">${fl.map((f, i) => `<a class="btn sm" href="${esc(f)}">⬇ Télécharger le fichier 3D${fl.length > 1 ? " " + (i+1) : ""}</a>`).join("")}</div>` : ""; })()}
+        ${(() => { const fl = (o.files && o.files.length) ? o.files : o.file ? [o.file] : []; return fl.length ? `<div class="trk-files">${fl.map((f, i) => `<a class="btn sm" href="${esc(f)}">Télécharger le fichier 3D${fl.length > 1 ? " " + (i+1) : ""}</a>`).join("")}</div>` : ""; })()}
         ${o.contact ? `<details style="margin-top:6px"><summary class="small" style="color:var(--glow);cursor:pointer">Voir le détail du client et de la commande</summary><div class="small" style="margin-top:6px;line-height:1.6">E-mail : <a href="mailto:${esc(o.contact.email)}">${esc(o.contact.email)}</a><br>Téléphone : <a href="tel:${esc(o.contact.phone)}">${esc(o.contact.phone)}</a><br>Adresse : ${esc(o.contact.address)}${o.contact.note ? "<br>Remarque : " + esc(o.contact.note) : ""}</div><pre style="white-space:pre-wrap;font:500 .8rem/1.5 var(--f-body);color:var(--hero-muted);background:#151a21;border-radius:10px;padding:10px;margin-top:8px">${esc(o.details || "")}</pre></details>` : ""}</div>
         <div class="ctl"><select data-k="status">${stepsFor(o).map(k => `<option value="${k}" ${k === last ? "selected" : ""}>${STEP_LABEL[k]}</option>`).join("")}</select>
         ${o.quote ? `<input data-k="amount" type="number" min="1" step="0.5" placeholder="Prix confirmé" value="${o.amount || ""}" style="max-width:150px">` : ""}
@@ -2254,7 +2290,7 @@ function calc(){
     <div class="line"><span>Impression${qty > 1 ? ` (${qty} × ${chf(piece)})` : ""}</span><span>${chf(piece*qty)}</span></div>
     ${perso.line}
     <div class="line"><span>La Poste ${ship.id==="economy"?"Economy":"Priority"}</span><span>${shipTxt(port)}</span></div>
-    ${ship.id === "economy" && port > 0 ? `<div class="line free"><span>Plus que ${chf(CONFIG.livraisonOfferteDes - sub)} pour la livraison offerte</span><span></span></div>` : port === 0 ? `<div class="line free"><span>Livraison offerte dès CHF ${CONFIG.livraisonOfferteDes} ✓</span><span></span></div>` : ""}`;
+    ${ship.id === "economy" && port > 0 ? `<div class="line free"><span>Plus que ${chf(CONFIG.livraisonOfferteDes - sub)} pour la livraison offerte</span><span></span></div>` : port === 0 ? `<div class="line free"><span>Livraison offerte (commande dès CHF ${CONFIG.livraisonOfferteDes})</span><span></span></div>` : ""}`;
   $("rTotal").textContent = fits ? chf(total) : "—";
   $("rInfo").textContent = `Remplissage ${infillTxt} · environ ${Math.max(1, Math.round(grams))} g de filament · environ ${fmtH(hours)} d'impression par pièce.`;
   $("rAfter").textContent = "Votre fichier .stl part avec la demande : rien à joindre.";
